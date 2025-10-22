@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lucid-aarohi-e874014e58-srv
+spec:
+  selector:
+    app: lucid-aarohi-e874014e58
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
